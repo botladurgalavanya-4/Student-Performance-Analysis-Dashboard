@@ -25,7 +25,7 @@ An interactive Student Performance Analysis Dashboard built using Microsoft Exce
 ![Student Performance Dashboard](Dashboard_Screenshot.png)
 
 ## Files Included
-- `Student_Performance_Analysis.xlsx` – Complete Excel workbook
+- `student_analysis.xlsx` – Complete Excel workbook
 - `Dashboard_Screenshot.png` – Dashboard screenshot
 
 ## Learning Outcomes
